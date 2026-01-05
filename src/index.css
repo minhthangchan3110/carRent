@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.icon_default{
+  width: 24px;
+  height: 24px;
+}
+
+.custom_bg{
+  background: #F6F7F9;
+}
