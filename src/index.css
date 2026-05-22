@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+.icon_default {
+  width: 24px;
+  height: 24px;
+}
+
+.hero {
+  position: relative;
+  background: #54A6FF;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 350px;
+  width: 640px;
+  display: flex;
+  align-items: center;
+  padding: 24px 24px 0px 24px;
+
+}
+
+.radar {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 340px;
+  height: 340px;
+}
+
+.radar-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 15px solid rgba(255, 255, 255, 0.18);
+  top: 88%;
+  left: -41%;
+  transform: translate(-50%, -50%);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 500;
+  color: #fff;
+  line-height: 1.5;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+
+}
+
+.hero p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.5;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.hero-btn {
+  background: #3B5BDB;
+  width: 120px;
+  height: 44px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.car-area {
+  position: absolute;
+  right: 20px;
+  bottom: 0;
+  z-index: 2;
+  height: 140px;
+  display: flex;
+  align-items: flex-end
+}
+
+.car-svg {
+  width: 200px;
+  height: 110px
+}
+
+.hero-2 {
+  position: relative;
+
+  min-height: 220px;
+  background: linear-gradient(120deg, #1749c9 0%, #2563eb 55%, #4a9af5 100%);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.hero-2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' preserveAspectRatio='none'%3E%3Cpolygon points='0,0 70,0 100,58 70,116 0,116 30,58' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='70,0 140,0 170,58 140,116 70,116 100,58' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='140,0 210,0 240,58 210,116 140,116 170,58' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='210,0 280,0 310,58 280,116 210,116 240,58' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='280,0 350,0 380,58 350,116 280,116 310,58' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='350,0 420,0 450,58 420,116 350,116 380,58' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='420,0 490,0 520,58 490,116 420,116 450,58' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='490,0 560,0 590,58 560,116 490,116 520,58' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='560,0 630,0 660,58 630,116 560,116 590,58' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='630,0 700,0 730,58 700,116 630,116 660,58' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='35,116 105,116 135,174 105,232 35,232 65,174' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='105,116 175,116 205,174 175,232 105,232 135,174' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='175,116 245,116 275,174 245,232 175,232 205,174' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='245,116 315,116 345,174 315,232 245,232 275,174' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='315,116 385,116 415,174 385,232 315,232 345,174' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='385,116 455,116 485,174 455,232 385,232 415,174' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='455,116 525,116 555,174 525,232 455,232 485,174' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='525,116 595,116 625,174 595,232 525,232 555,174' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='595,116 665,116 695,174 665,232 595,232 625,174' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='665,116 735,116 765,174 735,232 665,232 695,174' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='0,232 70,232 100,291 70,350 0,350 30,291' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='70,232 140,232 170,291 140,350 70,350 100,291' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='140,232 210,232 240,291 210,350 140,350 170,291' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='210,232 280,232 310,291 280,350 210,350 240,291' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='280,232 350,232 380,291 350,350 280,350 310,291' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='350,232 420,232 450,291 420,350 350,350 380,291' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='420,232 490,232 520,291 490,350 420,350 450,291' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='490,232 560,232 590,291 560,350 490,350 520,291' fill='%2360A5FA' fill-opacity='0.30'/%3E%3Cpolygon points='560,232 630,232 660,291 630,350 560,350 590,291' fill='white' fill-opacity='0.20'/%3E%3Cpolygon points='630,232 700,232 730,291 700,350 630,350 660,291' fill='%2360A5FA' fill-opacity='0.30'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  pointer-events: none;
+}
